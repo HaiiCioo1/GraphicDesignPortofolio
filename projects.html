@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | CIOO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a6e6f57d77.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <video autoplay muted loop id="bg-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <header class="hero">
+        <nav class="navbar container">
+            <a href="index.html" class="brand">CIOO</a>
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT ME</a>
+                <a href="projects.html">PROJECTS</a>
+            </div>
+            <a href="contact.html" class="button button--ghost">CONTACT</a>
+        </nav>
+
+        <div class="hero__content container">
+            <div class="hero__copy">
+                <p class="hero__eyebrow">PREVIEW</p>
+                <h1 class="hero__title">BEST PROJECTS</h1>
+                <p class="hero__description">Explore a portfolio of designs covering branding, illustration, and digital promotional materials. Each project is built with a clear visual concept and modern aesthetics.</p>
+            </div>
+            <div class="hero__visual">
+                <div class="projects-preview-scroll">
+                    <div class="projects-preview-track" id="projectsPreviewTrack">
+                        <div class="preview-slide">
+                            <img src="PICT/(2) LAZADA THUMBNAIL IN GAME.jpg" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/priview obh.jpg" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/Ej.png" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/OMBRELA.PNG" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/GOOPAY.png" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/PAYAKUMBUAH THUMBNAIL.PNG" alt="Project Preview">
+                        </div>
+                        <!-- Duplicate slides for seamless looping -->
+                        <div class="preview-slide">
+                            <img src="PICT/(2) LAZADA THUMBNAIL IN GAME.jpg" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/priview obh.jpg" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/Ej.png" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/OMBRELA.PNG" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/GOOPAY.png" alt="Project Preview">
+                        </div>
+                        <div class="preview-slide">
+                            <img src="PICT/PAYAKUMBUAH THUMBNAIL.PNG" alt="Project Preview">
+                        </div>
+                    </div>
+                </div>
+            </div>
+<script>
+// Optional: If you want to automate duplication for dynamic slides, use this script
+window.addEventListener('DOMContentLoaded', function() {
+  const track = document.getElementById('projectsPreviewTrack');
+  if (track) {
+    const slides = Array.from(track.children).slice(0, track.children.length / 2);
+    slides.forEach(slide => {
+      const clone = slide.cloneNode(true);
+      track.appendChild(clone);
+    });
+  }
+});
+    
+</script>
+        </div>
+    </header>
+</body>
+</html>
+<section class="trusted-logos">
+  <h2 class="trusted-title">Trusted by Industry Leaders</h2>
+  <p class="trusted-desc">
+    Kami membantu brand kreatif terhubung dengan generasi baru melalui desain digital dan branding modern.
+  </p>
+
+  <div class="logo-scroll">
+    <div class="logo-track">
+      <img src="PICT/gopay logo.png" alt="GoPay">
+      <img src="PICT/NES LOGO.PNG" alt="Nusantara Expedition Studio">
+      <img src="PICT/NES SPACE.PNG" alt="Nes Space">
+      <img src="PICT/PAYAKUMBUAH.PNG" alt="Payakumbuah Ranah Minang">
+      <img src="PICT/SOMETHINC.PNG" alt="Somethinc">
+      <img src="PICT/PERSIB LOGO.png" alt="PERSIB">
+      <img src="PICT/OBH LOGO.png" alt="OBH">
+      <img src="PICT/White horizontal logo.png" alt="LAZADA">
+      <img src="PICT/pigeon.png" alt="pigeon">
+
+      <img src="PICT/gopay logo.png" alt="GoPay">
+      <img src="PICT/NES LOGO.PNG" alt="Nusantara Expedition Studio">
+      <img src="PICT/NES SPACE.PNG" alt="Nes Space">
+      <img src="PICT/PAYAKUMBUAH.PNG" alt="Payakumbuah Ranah Minang">
+      <img src="PICT/SOMETHINC.PNG" alt="Somethinc">
+      <img src="PICT/PERSIB LOGO.png" alt="PERSIB">
+      <img src="PICT/OBH LOGO.png" alt="OBH">
+      <img src="PICT/White horizontal logo.png" alt="LAZADA">
+      <img src="PICT/pigeon.png" alt="pigeon">
+      <img src="PICT/pigeon.png" alt="pigeon">
+    </div>
+  </div>
+</section>
+
+    <section class="why-choose-us-section">
+        <h2 class="why-choose-title"><span class="highlight" style="background: linear-gradient(90deg,#ffffff,#4be4ff);-webkit-background-clip:text;background-clip:text;color:transparent;"> Why choose us?</span></h2>
+        <div class="why-choose-cards">
+            <div class="why-choose-card">
+                <div class="why-choose-icon" style="color:#4be4ff;">
+                  <!-- SVG Bar Chart Icon -->
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="5" y="20" width="5" height="13" rx="2" fill="#4be4ff"/>
+                    <rect x="16" y="12" width="5" height="21" rx="2" fill="#7ab4ff"/>
+                    <rect x="27" y="6" width="5" height="27" rx="2" fill="#ff9bff"/>
+                  </svg>
+                </div>
+                <h3>Experienced Team</h3>
+                <p>Kami menggabungkan developer, desainer, dan kreator berpengalaman dalam membangun brand dan komunitas digital.</p>
+            </div>
+            <div class="why-choose-card">
+                <div class="why-choose-icon" style="color:#7ab4ff;">
+                  <!-- SVG Checkmark Icon -->
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="19" cy="19" r="18" stroke="#7ab4ff" stroke-width="3" fill="none"/>
+                    <path d="M11 20.5L17 26L27 14" stroke="#7ab4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <h3>Trusted by Brands</h3>
+                <p>Bekerja sama dengan agensi dan institusi untuk menghadirkan pengalaman digital yang berdampak dan engaging.</p>
+            </div>
+            <div class="why-choose-card">
+                <div class="why-choose-icon" style="color:#7ab4ff;">
+                  <!-- SVG Rocket Icon -->
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 4L23 14L34 18L23 22L19 32L15 22L4 18L15 14L19 4Z" fill="#ffe16e" stroke="#ffe16e" stroke-width="2"/>
+                    <circle cx="19" cy="18" r="3" fill="#ff9bff"/>
+                  </svg>
+                </div>
+                <h3>Fast & Reliable</h3>
+                <p>Dari ide ke eksekusi, kami menyediakan pipeline proyek yang efisien dan komunikasi responsif di setiap langkah.</p>
+            </div>
+            <div class="why-choose-card">
+                <div class="why-choose-icon" style="color:#7ab4ff;">
+                  <!-- SVG Community Icon -->
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="11" cy="15" r="5" fill="#ff4b6e"/>
+                    <circle cx="27" cy="15" r="5" fill="#ff9bff"/>
+                    <ellipse cx="19" cy="27" rx="13" ry="6" fill="#4be4ff" fill-opacity="0.5"/>
+                  </svg>
+                </div>
+                <h3>Strong Community</h3>
+                <p>Memimpin komunitas digital yang solid, memastikan visibilitas, feedback, dan pengujian komunitas.</p>
+            </div>
+        </div>
+    </section>
+    <!-- End Why Choose Us Section -->
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">&copy; 2026 Alfito Endriyanto. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

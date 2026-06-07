@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CIOO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a6e6f57d77.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <video autoplay muted loop id="bg-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <header class="hero">
+        <nav class="navbar container">
+            <a href="index.html" class="brand">CIOO</a>
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT ME</a>
+                <a href="projects.html">PROJECTS</a>
+            </div>
+            <a href="contact.html" class="button button--ghost">CONTACT</a>
+        </nav>
+
+        <div class="hero__content container">
+            <div class="hero__copy">
+                <p class="hero__eyebrow">CONTACT</p>
+                <h1 class="hero__title">LET'S CONNECT AND COLLABORATE</h1>
+                <p class="hero__description">Jika Anda ingin bekerja sama atau berdiskusi tentang proyek desain, kirim email atau gunakan link kontak di bawah ini.</p>
+                <div class="hero__actions">
+                    <a href="mailto:alfitoendriyanto@mail.com" class="button button--modern"><i class="fa-solid fa-envelope"><img src="PICT/google-mail-gmail-icon-logo-symbol-free-png.webp" alt="Google Drive" class="button-icon"></i><span>Email</span></a>
+                    <a href="https://www.linkedin.com/in/alfito-endriyanto" class="button button--modern"><i class="fa-brands fa-linkedin"><img src="PICT/R.png" alt="Google Drive" class="button-icon"></i><span>LinkedIn</span></a>
+                    <a href="https://www.instagram.com/alfito.endriyanto?igsh=N290cGh1dzRoeWdo&utm_source=qr" class="button button--modern"><i class="fa-brands fa-instagram"><img src="PICT/IG-Logo-PNG-Transparent-Image.png" alt="Google Drive" class="button-icon"></i><span>Instagram</span></a>
+                    <a href="https://www.tiktok.com/@hii.cioo" class="button button--modern"><i class="fa-brands fa-tiktok"><img src="PICT/Tiktok-Logo-PNG-Photo.png" alt="Google Drive" class="button-icon"></i><span>TikTok</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="collaboration-section">
+        <div class="container collaboration-container">
+            <div class="collaboration-left">
+                <h2 class="collaboration-title">Mulai Kolaborasi</h2>
+                <p class="collaboration-description">Tertarik untuk membangun dimensi digital bersama? Silakan hubungi saya untuk mendiskusikan proyek Anda, atau sekadar bertukar sapa di ruang virtual.</p>
+                
+                <div class="collaboration-info">
+                    <div class="info-item">
+                        <span class="info-label">EMAIL</span>
+                        <p class="info-content">alfitoendriyanto@mail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">LOKASI</span>
+                        <p class="info-content">Mojokerto, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="collaboration-right">
+                <form class="collaboration-form" id="collaborationForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">NAMA</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Masukkan nama Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">EMAIL</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="Masukkan email Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic" class="form-label">TOPIC PUBLIKASI</label>
+                        <input type="text" id="topic" name="topic" class="form-input" placeholder="Topik yang ingin dibahas" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description" class="form-label">PESAN</label>
+                        <textarea id="description" name="description" class="form-textarea" placeholder="Deskripsikan ide proyek Anda..." rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="form-button">KONTAK</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">&copy; 2026 Alfito Endriyanto. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
